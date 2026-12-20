@@ -2,7 +2,6 @@
   "name": "ganakix",
   "version": "0.1.0",
   "description": "A thin TypeScript client for the Ganakix astrology API: one method per route, no dependencies.",
-  "private": true,
   "license": "MIT",
   "author": "Ganakix",
   "type": "module",
