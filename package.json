@@ -1,0 +1,20 @@
+{
+  "name": "ganakix",
+  "version": "0.1.0",
+  "description": "A thin TypeScript client for the Ganakix astrology API: one method per route, no dependencies.",
+  "private": true,
+  "license": "MIT",
+  "author": "Ganakix",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts"
+  },
+  "devDependencies": { "typescript": "^5.7.0" }
+}
