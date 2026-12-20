@@ -1,14 +1,24 @@
-# ganakix (TypeScript)
+# @ganakix/sdk (TypeScript)
 
 A thin client for the Ganakix astrology API: one method per route, no
 dependencies. It uses the runtime's own `fetch`.
 
 > Preview release, version 0.1.0.
 
+## Install
+
+From GitHub, until the package is on npm:
+
+```sh
+npm install github:ganakix/ganakix-node
+```
+
+npm builds it as it installs (TypeScript to `dist/`). The package is `@ganakix/sdk`.
+
 ## Quickstart
 
 ```ts
-import { GanakixClient, GanakixError } from "ganakix";
+import { GanakixClient, GanakixError } from "@ganakix/sdk";
 
 const ganakix = new GanakixClient({ apiKey: process.env.GANAKIX_API_KEY! });
 

@@ -1,0 +1,32 @@
+name: Publish
+
+# Runs only when a version tag (v0.1.0) is pushed. There is no token or secret
+# here: the store trusts this workflow through OIDC (trusted publishing), set
+# up by the owner on the store's site.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+      # Trusted publishing needs npm 11.5.1 or later.
+      - run: npm install -g npm@latest
+      - name: The tag matches the version
+        run: test "$GITHUB_REF_NAME" = "v$(node -p "require('./package.json').version")"
+      - run: npm install
+      - run: npm test
+      - run: npm publish --access public
