@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 (2026-12-21)
+
+README: install from npm (`npm install @ganakix/sdk`); the GitHub install stays
+as an alternative. The version (and the User-Agent) is 0.1.1; no other change.
+
 ## 0.1.0 (2026-12-20)
 
 First release. One method for each of the 135 routes of the Ganakix API 0.6.0,

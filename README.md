@@ -3,17 +3,23 @@
 A thin client for the Ganakix astrology API: one method per route, no
 dependencies. It uses the runtime's own `fetch`.
 
-> Preview release, version 0.1.0.
+> Preview release, version 0.1.1.
 
 ## Install
 
-From GitHub, until the package is on npm:
+From npm ([@ganakix/sdk](https://www.npmjs.com/package/@ganakix/sdk)):
+
+```sh
+npm install @ganakix/sdk
+```
+
+pnpm, Yarn and Bun work the same way: `pnpm add @ganakix/sdk`, `yarn add @ganakix/sdk`, `bun add @ganakix/sdk`.
+
+Or from GitHub, where npm builds it as it installs (TypeScript to `dist/`):
 
 ```sh
 npm install github:ganakix/ganakix-node
 ```
-
-npm builds it as it installs (TypeScript to `dist/`). The package is `@ganakix/sdk`.
 
 ## Quickstart
 

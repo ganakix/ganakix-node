@@ -1,6 +1,6 @@
 {
   "name": "@ganakix/sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A thin TypeScript client for the Ganakix astrology API: one method per route, no dependencies.",
   "license": "MIT",
   "author": "Ganakix",

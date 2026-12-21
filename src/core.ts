@@ -5,7 +5,7 @@
  * may replace (a test, a proxy, an older runtime).
  */
 export const DEFAULT_BASE_URL = "https://api.ganakix.com/v1";
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 export type QueryValue = string | number | boolean | undefined;
 
