@@ -1,7 +1,8 @@
 {
   "name": "@ganakix/sdk",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A thin TypeScript client for the Ganakix astrology API: one method per route, no dependencies.",
+  "keywords": ["astrology", "vedic-astrology", "panchang", "kundli", "horoscope", "numerology", "tarot"],
   "license": "MIT",
   "author": "Ganakix",
   "homepage": "https://ganakix.com",

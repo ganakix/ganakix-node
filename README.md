@@ -3,7 +3,9 @@
 A thin client for the Ganakix astrology API: one method per route, no
 dependencies. It uses the runtime's own `fetch`.
 
-> Preview release, version 0.1.1.
+> Preview release, version 0.1.2.
+
+Get a free API key at https://ganakix.com. API reference: https://ganakix.com/docs/reference
 
 ## Install
 

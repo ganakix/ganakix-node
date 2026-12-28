@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 (2026-12-29)
+
+The README says where to get an API key and where the API reference is; the
+package has search words for the store. The client is unchanged.
+
 ## 0.1.1 (2026-12-21)
 
 README: install from npm (`npm install @ganakix/sdk`); the GitHub install stays
